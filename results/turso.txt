@@ -1,0 +1,5 @@
+Starting ingest...
+nutrient: 474 rows in 0.65s
+food: 7793 rows in 2.29s
+food_nutrient: 644125 rows in 275.01s
+--------------------------------------------------

@@ -1,0 +1,7 @@
+python-dotenv
+pandas
+psycopg2
+requests
+libsql-client
+psycopg[binary]
+psycopg-pool

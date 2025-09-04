@@ -1,0 +1,6 @@
+.env
+.venv/
+
+turso_local.db
+
+__pycache__/
